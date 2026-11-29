@@ -1,0 +1,14 @@
+# Dataset CSVs (exceeds GitHub 100MB limit; auto-downloaded by train_models.py)
+data/
+.cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
